@@ -188,7 +188,7 @@ main{height:auto;display:block;padding:0}
 </div>
 <div class="headright">
 <strong>GAMBIA BUREAU OF STATISTICS</strong><br>
-GIS / Cartography Unit · Research demonstration
+GIS-Cartography Unit · Research demonstration
 </div>
 </header>
 
@@ -288,7 +288,7 @@ GIS / Cartography Unit · Research demonstration
 <p class="hint">Exports contain source attributes and calculations derived from the currently loaded dataset.</p>
 </div>
 
-<div class="foot">Produced by Ansu Singhateh · GIS Analyst | GIS / Cartography Unit | Gambia Bureau of Statistics</div>
+<div class="foot">Produced by Ansu Singhateh · GIS Analyst | GIS-Cartography Unit | Gambia Bureau of Statistics</div>
 </section>
 
 <section class="panel map-panel">
@@ -413,8 +413,8 @@ L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/
 L.tileLayer('https://{s}.basemaps.cartocdn.com/light_only_labels/{z}/{x}/{y}{r}.png',{subdomains:'abcd',maxZoom:19,attribution:'© CARTO'})
 ]),
 terrain:L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Terrain_Base/MapServer/tile/{z}/{y}/{x}',{maxZoom:13,attribution:'Tiles © Esri'}),
-light:L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png',{subdomains:'abcd',maxZoom:20,attribution:'© CARTO'}),
-dark:L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png',{subdomains:'abcd',maxZoom:20,attribution:'© CARTO'})
+light:L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png?key=cb1_5hhb_1_8dda287f1ba21da300e7b42c',{subdomains:'abcd',maxZoom:20,attribution:'© CARTO'}),
+dark:L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png?key=cb1_5hhb_1_8dda287f1ba21da300e7b42c',{subdomains:'abcd',maxZoom:20,attribution:'© CARTO'})
 };
 base.satellite.addTo(map);
 
